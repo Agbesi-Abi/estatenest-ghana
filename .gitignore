@@ -1,0 +1,6 @@
+node_modules/
+.data/
+public/app.*
+public/*.png
+.env
+public/img_26-*.jpg
